@@ -1,0 +1,5 @@
+*.o
+process_creation
+output_program
+simple_program
+*.exe
